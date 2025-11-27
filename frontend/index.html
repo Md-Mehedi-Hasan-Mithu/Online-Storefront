@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Storefront</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Online Storefront</h1>
+    <div id="filter">
+        <label for="category">Filter by Category:</label>
+        <select id="category">
+            <option value="">All</option>
+            <option value="electronics">Electronics</option>
+            <option value="jewelery">Jewelery</option>
+            <option value="men's clothing">Men's Clothing</option>
+            <option value="women's clothing">Women's Clothing</option>
+        </select>
+    </div>
+    <div id="products"></div>
+    <div id="product-details" style="display:none;"></div>
+    <div id="add-product">
+        <h2>Add Product</h2>
+        <form id="add-form">
+            <input type="text" id="title" placeholder="Title" required>
+            <input type="number" id="price" placeholder="Price" step="0.01" required>
+            <input type="text" id="category-add" placeholder="Category" required>
+            <textarea id="description" placeholder="Description" required></textarea>
+            <input type="url" id="image" placeholder="Image URL" required>
+            <button type="submit">Add Product</button>
+        </form>
+    </div>
+    <div id="edit-product" style="display:none;">
+        <h2>Edit Product</h2>
+        <form id="edit-form">
+            <input type="text" id="edit-title" placeholder="Title" required>
+            <input type="number" id="edit-price" placeholder="Price" step="0.01" required>
+            <input type="text" id="edit-category" placeholder="Category" required>
+            <textarea id="edit-description" placeholder="Description" required></textarea>
+            <input type="url" id="edit-image" placeholder="Image URL" required>
+            <button type="submit">Update Product</button>
+            <button type="button" id="cancel-edit">Cancel</button>
+        </form>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
